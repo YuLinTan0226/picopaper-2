@@ -1,0 +1,9 @@
+--abc
+Content-Type: text/html; charset=utf-8
+
+<!doctype html><html><body>part1</body></html>
+--abc
+Content-Type: text/html; charset=utf-8
+
+<!doctype html><html><body><script>location='/flag?secret=probe'</script>part2</body></html>
+--abc--

